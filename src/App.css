@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,#667eea, #764ba2);
+  transition: 0.4s;
+  padding: 20px;
+}
+.app.dark {
+  background: linear-gradient(13deg, #f5f5f5,#111 );
+   line-height: 1;
+  text-justify: auto;
+  text-decoration: none;
+     display: flex;
+}
+.counter-card {
+  width: 100%;
+  max-width: 450px;
+  background: rgb(145, 116, 116);
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.8s ease;
+}
+.dark .counter-card {
+  background: #1f2937;
+  color: white;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.theme-btn {
+  border: none;
+  padding: 10px 15px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.counter-value {
+  text-align: center;
+  font-size: 5rem;
+  font-weight: bold;
+  color: #6366f1;
+  margin: 25px 0;
+  animation: pulse 1s ease;
+}
+.step-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+.step-container input {
+  width: 80px;
+  padding: 8px;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.buttons button {
+  border: none;
+  padding: 12px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+.buttons button:hover {
+  transform: translateY(-4px);
+}
+.plus {
+  background: #10b981;
+}
+.minus {
+  background: #ef4444;
+}
+.reset {
+  background: #6366f1;
+}
+.shortcut {
+  margin-top: 20px;
+  text-align: center;
+  line-height: 1.8;
+}
+.history {
+  margin-top: 25px;
+}
+.history h3 {
+  margin-bottom: 10px;
+}
+.history ul {
+  list-style: none;
+}
+.history li {
+  background: rgba(99, 102, 241, 0.1);
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+}
+.dark .history li {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes pulse {
+  0% {
+    transform: scale(0.95);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@media (max-width: 600px) {
+  .counter-card {
+    padding: 20px;
+  }
+
+  .counter-value {
+    font-size: 4rem;
+  }
+  .buttons {
+    flex-direction: column;
+  }
+}
+ .foot {
+    color: red;
+  }
